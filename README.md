@@ -25,19 +25,10 @@ and algorithmic trading environments.
 
 🏗️ Project Architecture
 
-crypto-trading-agent/
-│
-├── main.py                  # Entry point
-├── src/
-│   ├── agents.py           # Trading agent logic
-│   ├── analysis.py         # Profit, signal, confidence
-│   ├── risk.py             # Risk scoring logic
-│   ├── pipeline.py         # Data cleaning pipeline
-│   ├── prompts.py          # Prompt engineering
-│   ├── models.py           # Data models (dataclasses)
-│
-├── .gitignore
-└── README.md
+<img width="470" height="275" alt="image" src="https://github.com/user-attachments/assets/fde91c67-df68-4c3b-8bd9-4813f8a3073a" />
+
+
+
 
 
 🔄 System Workflow
